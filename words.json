@@ -1,0 +1,8066 @@
+{
+  "version": 1,
+  "source": "AWL570.docx",
+  "count": 612,
+  "words": [
+    {
+      "id": "abandon",
+      "order": 1,
+      "word": "abandon",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "放弃；遗弃；抛弃"
+        }
+      ]
+    },
+    {
+      "id": "abstract",
+      "order": 2,
+      "word": "abstract",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "抽象的；理论上的；不具体的"
+        }
+      ]
+    },
+    {
+      "id": "academy",
+      "order": 3,
+      "word": "academy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "学院；研究院；学会"
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "order": 4,
+      "word": "access",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "通道；入口；接触机会；使用权"
+        }
+      ]
+    },
+    {
+      "id": "accelerate",
+      "order": 5,
+      "word": "accelerate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "加速；促进；使提前发生"
+        }
+      ]
+    },
+    {
+      "id": "accommodate",
+      "order": 6,
+      "word": "accommodate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "容纳；提供住宿；适应；顾及"
+        }
+      ]
+    },
+    {
+      "id": "accompany",
+      "order": 7,
+      "word": "accompany",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "陪伴；陪同；伴随"
+        }
+      ]
+    },
+    {
+      "id": "accumulate",
+      "order": 8,
+      "word": "accumulate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "积累；积聚；逐渐增加"
+        }
+      ]
+    },
+    {
+      "id": "accurate",
+      "order": 9,
+      "word": "accurate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "准确的；精确的；无误的"
+        }
+      ]
+    },
+    {
+      "id": "achieve",
+      "order": 10,
+      "word": "achieve",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "实现；达到；取得"
+        }
+      ]
+    },
+    {
+      "id": "acknowledge",
+      "order": 11,
+      "word": "acknowledge",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "承认；认可；确认"
+        }
+      ]
+    },
+    {
+      "id": "acquire",
+      "order": 12,
+      "word": "acquire",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "获得；取得；习得"
+        }
+      ]
+    },
+    {
+      "id": "adapt",
+      "order": 13,
+      "word": "adapt",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "适应；使适合；改编；改装"
+        }
+      ]
+    },
+    {
+      "id": "adequate",
+      "order": 14,
+      "word": "adequate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "足够的；充足的；适当的；合格的"
+        }
+      ]
+    },
+    {
+      "id": "adjacent",
+      "order": 15,
+      "word": "adjacent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "邻近的；毗邻的；相邻的"
+        }
+      ]
+    },
+    {
+      "id": "adjust",
+      "order": 16,
+      "word": "adjust",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "调整；调节；校正；适应"
+        }
+      ]
+    },
+    {
+      "id": "adult",
+      "order": 17,
+      "word": "adult",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "成年的；成熟的；成人的"
+        }
+      ]
+    },
+    {
+      "id": "advocate",
+      "order": 18,
+      "word": "advocate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提倡；主张；拥护；倡导"
+        }
+      ]
+    },
+    {
+      "id": "affect",
+      "order": 19,
+      "word": "affect",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "影响；对…产生作用；打动；感染"
+        }
+      ]
+    },
+    {
+      "id": "aggregate",
+      "order": 20,
+      "word": "aggregate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "汇集；合计；聚合；聚集"
+        }
+      ]
+    },
+    {
+      "id": "aid",
+      "order": 21,
+      "word": "aid",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "帮助；援助；救助；辅助手段"
+        }
+      ]
+    },
+    {
+      "id": "albeit",
+      "order": 22,
+      "word": "albeit",
+      "senses": [
+        {
+          "pos": [
+            "conj."
+          ],
+          "zh": "虽然；尽管"
+        }
+      ]
+    },
+    {
+      "id": "allocate",
+      "order": 23,
+      "word": "allocate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "分配；分派；拨给；划拨"
+        }
+      ]
+    },
+    {
+      "id": "alter",
+      "order": 24,
+      "word": "alter",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "改变；更改；变动；修改"
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "order": 25,
+      "word": "alternative",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "可替代的；替代的；另外的；备选的"
+        }
+      ]
+    },
+    {
+      "id": "ambiguous",
+      "order": 26,
+      "word": "ambiguous",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "模棱两可的；含糊的；有歧义的"
+        }
+      ]
+    },
+    {
+      "id": "amend",
+      "order": 27,
+      "word": "amend",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "修订；修改；改正；修正"
+        }
+      ]
+    },
+    {
+      "id": "analogy",
+      "order": 28,
+      "word": "analogy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "类比；比喻；比拟；相似之处"
+        }
+      ]
+    },
+    {
+      "id": "analyze",
+      "order": 29,
+      "word": "analyze",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "分析；解析；剖析"
+        }
+      ]
+    },
+    {
+      "id": "annual",
+      "order": 30,
+      "word": "annual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "每年的；年度的；一年一次的"
+        }
+      ]
+    },
+    {
+      "id": "anticipate",
+      "order": 31,
+      "word": "anticipate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "预料；预期；期待；预先考虑到"
+        }
+      ]
+    },
+    {
+      "id": "apparent",
+      "order": 32,
+      "word": "apparent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明显的；显而易见的；表面上的；貌似的"
+        }
+      ]
+    },
+    {
+      "id": "append",
+      "order": 33,
+      "word": "append",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "附加；添加；增补；附上"
+        }
+      ]
+    },
+    {
+      "id": "applicable",
+      "order": 34,
+      "word": "applicable",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "适用的；可应用的；适合的"
+        }
+      ]
+    },
+    {
+      "id": "appreciate",
+      "order": 35,
+      "word": "appreciate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "欣赏；赏识；感激；理解"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "order": 36,
+      "word": "approach",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "接近；靠近；临近；着手处理"
+        }
+      ]
+    },
+    {
+      "id": "appropriate",
+      "order": 37,
+      "word": "appropriate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "适当的；恰当的；合适的；得体的"
+        }
+      ]
+    },
+    {
+      "id": "approximate",
+      "order": 38,
+      "word": "approximate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "大约的；近似的；粗略的"
+        }
+      ]
+    },
+    {
+      "id": "arbitrary",
+      "order": 39,
+      "word": "arbitrary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "任意的；随意的；武断的；专断的"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "order": 40,
+      "word": "area",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "面积；区域；地区；领域"
+        }
+      ]
+    },
+    {
+      "id": "ascertain",
+      "order": 41,
+      "word": "ascertain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "查明；弄清；确定"
+        }
+      ]
+    },
+    {
+      "id": "aspect",
+      "order": 42,
+      "word": "aspect",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "方面；层面；特征；外观"
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "order": 43,
+      "word": "assemble",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "集合；聚集；组装；装配"
+        }
+      ]
+    },
+    {
+      "id": "assess",
+      "order": 44,
+      "word": "assess",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "评估；评价；估算；核定"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "order": 45,
+      "word": "assign",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "分配；指派；布置；指定"
+        }
+      ]
+    },
+    {
+      "id": "assist",
+      "order": 46,
+      "word": "assist",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "帮助；协助；援助"
+        }
+      ]
+    },
+    {
+      "id": "assume",
+      "order": 47,
+      "word": "assume",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "假定；假设；认为；承担"
+        }
+      ]
+    },
+    {
+      "id": "assure",
+      "order": 48,
+      "word": "assure",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "向…保证；使确信；确保；使放心"
+        }
+      ]
+    },
+    {
+      "id": "attach",
+      "order": 49,
+      "word": "attach",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "系上；附上；连接；使依恋"
+        }
+      ]
+    },
+    {
+      "id": "attain",
+      "order": 50,
+      "word": "attain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "达到；实现；获得；取得"
+        }
+      ]
+    },
+    {
+      "id": "attitude",
+      "order": 51,
+      "word": "attitude",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "态度；看法；姿态；心态"
+        }
+      ]
+    },
+    {
+      "id": "attribute",
+      "order": 52,
+      "word": "attribute",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "把…归因于；认为…属于；认为…出自"
+        }
+      ]
+    },
+    {
+      "id": "author",
+      "order": 53,
+      "word": "author",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "作者；作家；著者；创始人"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "order": 54,
+      "word": "authority",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "权力；职权；当局；权威"
+        }
+      ]
+    },
+    {
+      "id": "automate",
+      "order": 55,
+      "word": "automate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使自动化；实现自动化"
+        }
+      ]
+    },
+    {
+      "id": "available",
+      "order": 56,
+      "word": "available",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "可用的；可获得的；有空的；可买到的"
+        }
+      ]
+    },
+    {
+      "id": "aware",
+      "order": 57,
+      "word": "aware",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "意识到的；知道的；察觉到的；有意识的"
+        }
+      ]
+    },
+    {
+      "id": "behalf",
+      "order": 58,
+      "word": "behalf",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "代表；为了…的利益；以…名义"
+        }
+      ]
+    },
+    {
+      "id": "benefit",
+      "order": 59,
+      "word": "benefit",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "利益；好处；益处；福利"
+        }
+      ]
+    },
+    {
+      "id": "bias",
+      "order": 60,
+      "word": "bias",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "偏见；偏向；偏差；倾向"
+        }
+      ]
+    },
+    {
+      "id": "bond",
+      "order": 61,
+      "word": "bond",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "债券；契约；纽带；联系"
+        }
+      ]
+    },
+    {
+      "id": "brief",
+      "order": 62,
+      "word": "brief",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "简短的；简洁的；短暂的"
+        }
+      ]
+    },
+    {
+      "id": "bulk",
+      "order": 63,
+      "word": "bulk",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "体积；容积；大量；大部分"
+        }
+      ]
+    },
+    {
+      "id": "capable",
+      "order": 64,
+      "word": "capable",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "有能力的；能干的；能够…的"
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "order": 65,
+      "word": "capacity",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "容量；容积；能力；产能"
+        }
+      ]
+    },
+    {
+      "id": "category",
+      "order": 66,
+      "word": "category",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "类别；种类；范畴"
+        }
+      ]
+    },
+    {
+      "id": "cautious",
+      "order": 67,
+      "word": "cautious",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "谨慎的；小心的；慎重的"
+        }
+      ]
+    },
+    {
+      "id": "cease",
+      "order": 68,
+      "word": "cease",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "停止；终止；结束"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "order": 69,
+      "word": "challenge",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "挑战；竞赛邀请；难题；质疑"
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "order": 70,
+      "word": "channel",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "频道；渠道；途径；水道"
+        }
+      ]
+    },
+    {
+      "id": "chapter",
+      "order": 71,
+      "word": "chapter",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "章；章节；时期；篇章"
+        }
+      ]
+    },
+    {
+      "id": "chart",
+      "order": 72,
+      "word": "chart",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "图表；航海图；曲线图；排行榜"
+        }
+      ]
+    },
+    {
+      "id": "chemical",
+      "order": 73,
+      "word": "chemical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "化学的；化学方面的；与化学有关的"
+        }
+      ]
+    },
+    {
+      "id": "circumstance",
+      "order": 74,
+      "word": "circumstance",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "情况；情形；环境；条件"
+        }
+      ]
+    },
+    {
+      "id": "cite",
+      "order": 75,
+      "word": "cite",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "引用；引证；列举；表彰"
+        }
+      ]
+    },
+    {
+      "id": "civil",
+      "order": 76,
+      "word": "civil",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "公民的；民事的；文明的；有礼貌的"
+        }
+      ]
+    },
+    {
+      "id": "clarify",
+      "order": 77,
+      "word": "clarify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "澄清；阐明；使清楚；使明白"
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "order": 78,
+      "word": "classic",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "经典的；典型的；一流的；典范的"
+        }
+      ]
+    },
+    {
+      "id": "clause",
+      "order": 79,
+      "word": "clause",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "从句；分句；条款；子句"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "order": 80,
+      "word": "code",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "代码；密码；法规；行为准则"
+        }
+      ]
+    },
+    {
+      "id": "coherent",
+      "order": 81,
+      "word": "coherent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "连贯的；有条理的；一致的；清晰的"
+        }
+      ]
+    },
+    {
+      "id": "coincide",
+      "order": 82,
+      "word": "coincide",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "同时发生；相重合；一致；相符"
+        }
+      ]
+    },
+    {
+      "id": "collapse",
+      "order": 83,
+      "word": "collapse",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "倒塌；塌陷；崩溃；昏倒"
+        }
+      ]
+    },
+    {
+      "id": "colleague",
+      "order": 84,
+      "word": "colleague",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "同事；同僚；共事者"
+        }
+      ]
+    },
+    {
+      "id": "commence",
+      "order": 85,
+      "word": "commence",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "开始；着手；正式启动"
+        }
+      ]
+    },
+    {
+      "id": "comment",
+      "order": 86,
+      "word": "comment",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "评论；意见；议论；注释"
+        }
+      ]
+    },
+    {
+      "id": "commission",
+      "order": 87,
+      "word": "commission",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "任务；委托；佣金；委员会"
+        }
+      ]
+    },
+    {
+      "id": "commit",
+      "order": 88,
+      "word": "commit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "犯（罪、错）；承诺；投入；使承担义务"
+        }
+      ]
+    },
+    {
+      "id": "commodity",
+      "order": 89,
+      "word": "commodity",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "商品；货物；日用品；大宗商品"
+        }
+      ]
+    },
+    {
+      "id": "communicate",
+      "order": 90,
+      "word": "communicate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "传达；交流；沟通；传播"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "order": 91,
+      "word": "community",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "社区；社会；群体；共同体"
+        }
+      ]
+    },
+    {
+      "id": "compatible",
+      "order": 92,
+      "word": "compatible",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "兼容的；相容的；协调的；合得来的"
+        }
+      ]
+    },
+    {
+      "id": "compensate",
+      "order": 93,
+      "word": "compensate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "补偿；赔偿；弥补；抵消"
+        }
+      ]
+    },
+    {
+      "id": "compile",
+      "order": 94,
+      "word": "compile",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "汇编；编纂；收集整理；编译"
+        }
+      ]
+    },
+    {
+      "id": "complement",
+      "order": 95,
+      "word": "complement",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "补充；补足物；互补物；补语"
+        }
+      ]
+    },
+    {
+      "id": "complex",
+      "order": 96,
+      "word": "complex",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "复杂的；复合的；合成的；难懂的"
+        }
+      ]
+    },
+    {
+      "id": "component",
+      "order": 97,
+      "word": "component",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "组成部分；成分；部件；元件"
+        }
+      ]
+    },
+    {
+      "id": "compound",
+      "order": 98,
+      "word": "compound",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "化合物；混合物；复合物；有围栏的院落"
+        }
+      ]
+    },
+    {
+      "id": "comprehensive",
+      "order": 99,
+      "word": "comprehensive",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "全面的；综合的；广泛的；详尽的"
+        }
+      ]
+    },
+    {
+      "id": "comprise",
+      "order": 100,
+      "word": "comprise",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "包括；包含；由…组成；构成"
+        }
+      ]
+    },
+    {
+      "id": "compute",
+      "order": 101,
+      "word": "compute",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "计算；估算；用计算机计算"
+        }
+      ]
+    },
+    {
+      "id": "conceive",
+      "order": 102,
+      "word": "conceive",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "怀孕；构思；设想；想象"
+        }
+      ]
+    },
+    {
+      "id": "concentrate",
+      "order": 103,
+      "word": "concentrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "集中（注意力、精力）；专心；聚集；浓缩"
+        }
+      ]
+    },
+    {
+      "id": "concept",
+      "order": 104,
+      "word": "concept",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "概念；观念；基本构想"
+        }
+      ]
+    },
+    {
+      "id": "concise",
+      "order": 105,
+      "word": "concise",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "简明的；简洁的；言简意赅的"
+        }
+      ]
+    },
+    {
+      "id": "conclude",
+      "order": 106,
+      "word": "conclude",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "结束；终止；得出结论；缔结"
+        }
+      ]
+    },
+    {
+      "id": "concrete",
+      "order": 107,
+      "word": "concrete",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "混凝土"
+        },
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "具体的；实际的；有形的"
+        }
+      ]
+    },
+    {
+      "id": "concurrent",
+      "order": 108,
+      "word": "concurrent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "同时发生的；并存的；同时进行的；并发的"
+        }
+      ]
+    },
+    {
+      "id": "conduct",
+      "order": 109,
+      "word": "conduct",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "行为举止；品行"
+        },
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "实施；开展"
+        }
+      ]
+    },
+    {
+      "id": "confer",
+      "order": 110,
+      "word": "confer",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "磋商；协商；授予；赋予"
+        }
+      ]
+    },
+    {
+      "id": "confidential",
+      "order": 111,
+      "word": "confidential",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "机密的；保密的；秘密的；私密的"
+        }
+      ]
+    },
+    {
+      "id": "confine",
+      "order": 112,
+      "word": "confine",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "限制；局限；禁闭；关押"
+        }
+      ]
+    },
+    {
+      "id": "confirm",
+      "order": 113,
+      "word": "confirm",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "证实；确认；核实；批准"
+        }
+      ]
+    },
+    {
+      "id": "conflict",
+      "order": 114,
+      "word": "conflict",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "冲突；斗争；争执；矛盾"
+        }
+      ]
+    },
+    {
+      "id": "conform",
+      "order": 115,
+      "word": "conform",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "遵守；遵从；符合；顺应"
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "order": 116,
+      "word": "consent",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "同意；准许；赞成；应允"
+        }
+      ]
+    },
+    {
+      "id": "consequence",
+      "order": 117,
+      "word": "consequence",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "后果；结果；影响；重要性"
+        }
+      ]
+    },
+    {
+      "id": "consequent",
+      "order": 118,
+      "word": "consequent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "随之而来的；作为结果的；必然的"
+        }
+      ]
+    },
+    {
+      "id": "considerable",
+      "order": 119,
+      "word": "considerable",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相当大的；可观的；大量的；重要的"
+        }
+      ]
+    },
+    {
+      "id": "consist",
+      "order": 120,
+      "word": "consist",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "由…组成；由…构成；在于；存在于"
+        }
+      ]
+    },
+    {
+      "id": "consistent",
+      "order": 121,
+      "word": "consistent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "一贯的；始终如一的；一致的；相符的"
+        }
+      ]
+    },
+    {
+      "id": "constant",
+      "order": 122,
+      "word": "constant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "持续不断的；经常的；恒定的；不变的"
+        }
+      ]
+    },
+    {
+      "id": "constitute",
+      "order": 123,
+      "word": "constitute",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "构成；组成；设立；成立"
+        }
+      ]
+    },
+    {
+      "id": "constrain",
+      "order": 124,
+      "word": "constrain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "强迫；迫使；约束；限制"
+        }
+      ]
+    },
+    {
+      "id": "construct",
+      "order": 125,
+      "word": "construct",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "建造；构建；组装；创立"
+        }
+      ]
+    },
+    {
+      "id": "consult",
+      "order": 126,
+      "word": "consult",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "咨询；请教；查阅；商议"
+        }
+      ]
+    },
+    {
+      "id": "consume",
+      "order": 127,
+      "word": "consume",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "消耗；耗费；消费；吃喝"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "order": 128,
+      "word": "contact",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "接触；联系；联络；交往"
+        }
+      ]
+    },
+    {
+      "id": "contemporary",
+      "order": 129,
+      "word": "contemporary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "当代的；现代的；同时代的；同时发生的"
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "order": 130,
+      "word": "context",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "上下文；语境；背景；环境"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "order": 131,
+      "word": "contract",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "合同；契约；有约束力的协议"
+        }
+      ]
+    },
+    {
+      "id": "contradict",
+      "order": 132,
+      "word": "contradict",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "反驳；驳斥；与…矛盾；与…抵触"
+        }
+      ]
+    },
+    {
+      "id": "contrary",
+      "order": 133,
+      "word": "contrary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相反的；对立的；违背的；固执的"
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "order": 134,
+      "word": "contrast",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "对比；对照；形成对比；映衬"
+        }
+      ]
+    },
+    {
+      "id": "contribute",
+      "order": 135,
+      "word": "contribute",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "贡献；捐助；有助于；投稿"
+        }
+      ]
+    },
+    {
+      "id": "controversy",
+      "order": 136,
+      "word": "controversy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "争议；争论；论战；争端"
+        }
+      ]
+    },
+    {
+      "id": "convene",
+      "order": 137,
+      "word": "convene",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "召集；召开；开会；集会"
+        }
+      ]
+    },
+    {
+      "id": "converse",
+      "order": 138,
+      "word": "converse",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "交谈；谈话"
+        },
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相反的；逆向的"
+        }
+      ]
+    },
+    {
+      "id": "convert",
+      "order": 139,
+      "word": "convert",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "转换；转变；改造；改信"
+        }
+      ]
+    },
+    {
+      "id": "convince",
+      "order": 140,
+      "word": "convince",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使确信；使信服；说服；使意识到"
+        }
+      ]
+    },
+    {
+      "id": "cooperate",
+      "order": 141,
+      "word": "cooperate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "合作；协作；配合；协助"
+        }
+      ]
+    },
+    {
+      "id": "coordinate",
+      "order": 142,
+      "word": "coordinate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "协调；统筹；整合；使相配合"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "order": 143,
+      "word": "core",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "果心；核心；要点；精髓"
+        }
+      ]
+    },
+    {
+      "id": "corporate",
+      "order": 144,
+      "word": "corporate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "公司的；企业的；法人的；共同的"
+        }
+      ]
+    },
+    {
+      "id": "couple",
+      "order": 145,
+      "word": "couple",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "一对；几个；情侣；夫妻"
+        }
+      ]
+    },
+    {
+      "id": "create",
+      "order": 146,
+      "word": "create",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "创造；创建；创作；引起"
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "order": 147,
+      "word": "credit",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "赊购；信贷；学分；赞扬"
+        }
+      ]
+    },
+    {
+      "id": "criteria",
+      "order": 148,
+      "word": "criteria",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "标准；准则；尺度；条件"
+        }
+      ]
+    },
+    {
+      "id": "crucial",
+      "order": 149,
+      "word": "crucial",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "至关重要的；关键的；决定性的；紧要的"
+        }
+      ]
+    },
+    {
+      "id": "culture",
+      "order": 150,
+      "word": "culture",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "文化；文明；修养；素养"
+        }
+      ]
+    },
+    {
+      "id": "currency",
+      "order": 151,
+      "word": "currency",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "货币；通货；流通；通用"
+        }
+      ]
+    },
+    {
+      "id": "cycle",
+      "order": 152,
+      "word": "cycle",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "循环；周期；轮回；自行车"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "order": 153,
+      "word": "data",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "数据；资料；信息；事实"
+        }
+      ]
+    },
+    {
+      "id": "debate",
+      "order": 154,
+      "word": "debate",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "辩论；争论；讨论；辩论会"
+        }
+      ]
+    },
+    {
+      "id": "decade",
+      "order": 155,
+      "word": "decade",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "十年；十年期；十年间；年代"
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "order": 156,
+      "word": "decline",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "下降；减少；衰退；婉拒"
+        }
+      ]
+    },
+    {
+      "id": "deduce",
+      "order": 157,
+      "word": "deduce",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "推断；推论；演绎；推导"
+        }
+      ]
+    },
+    {
+      "id": "define",
+      "order": 158,
+      "word": "define",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "下定义；界定；明确；限定"
+        }
+      ]
+    },
+    {
+      "id": "definite",
+      "order": 159,
+      "word": "definite",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明确的；确定的；肯定的；清楚的"
+        }
+      ]
+    },
+    {
+      "id": "demonstrate",
+      "order": 160,
+      "word": "demonstrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "证明；论证；演示；示威"
+        }
+      ]
+    },
+    {
+      "id": "denote",
+      "order": 161,
+      "word": "denote",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "表示；指代；代表；意味着"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "order": 162,
+      "word": "deny",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "否认；否定；拒绝；拒绝给予"
+        }
+      ]
+    },
+    {
+      "id": "depress",
+      "order": 163,
+      "word": "depress",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使沮丧；使消沉；压低；使萧条"
+        }
+      ]
+    },
+    {
+      "id": "derive",
+      "order": 164,
+      "word": "derive",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "获得；取得；源于；派生"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "order": 165,
+      "word": "design",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "设计；构思；规划"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "设计；方案；图案"
+        }
+      ]
+    },
+    {
+      "id": "detect",
+      "order": 166,
+      "word": "detect",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "发现；察觉；查明；检测"
+        }
+      ]
+    },
+    {
+      "id": "detrimental",
+      "order": 167,
+      "word": "detrimental",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "有害的；不利的；有损的"
+        }
+      ]
+    },
+    {
+      "id": "deviate",
+      "order": 168,
+      "word": "deviate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "偏离；背离；违背；偏离常规"
+        }
+      ]
+    },
+    {
+      "id": "device",
+      "order": 169,
+      "word": "device",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "装置；设备；器具；手段"
+        }
+      ]
+    },
+    {
+      "id": "devote",
+      "order": 170,
+      "word": "devote",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "致力于；献身于；专用于；投入"
+        }
+      ]
+    },
+    {
+      "id": "differentiate",
+      "order": 171,
+      "word": "differentiate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "区分；辨别；区别；使不同"
+        }
+      ]
+    },
+    {
+      "id": "dimension",
+      "order": 172,
+      "word": "dimension",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "尺寸；维度；方面；规模"
+        }
+      ]
+    },
+    {
+      "id": "diminish",
+      "order": 173,
+      "word": "diminish",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "减少；缩小；减弱；贬低"
+        }
+      ]
+    },
+    {
+      "id": "discipline",
+      "order": 174,
+      "word": "discipline",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "纪律；惩戒；训练；学科"
+        }
+      ]
+    },
+    {
+      "id": "discrepancy",
+      "order": 175,
+      "word": "discrepancy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "差异；不一致；不符；出入"
+        }
+      ]
+    },
+    {
+      "id": "discrete",
+      "order": 176,
+      "word": "discrete",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "离散的；分立的；独立的；互不相连的"
+        }
+      ]
+    },
+    {
+      "id": "discriminate",
+      "order": 177,
+      "word": "discriminate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "区分；辨别；区别对待；歧视"
+        }
+      ]
+    },
+    {
+      "id": "displace",
+      "order": 178,
+      "word": "displace",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "移开；移动；取代；迫使离开"
+        }
+      ]
+    },
+    {
+      "id": "display",
+      "order": 179,
+      "word": "display",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "展示；陈列；显示；表现"
+        }
+      ]
+    },
+    {
+      "id": "dispose",
+      "order": 180,
+      "word": "dispose",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "安排；布置；处置；使倾向于"
+        }
+      ]
+    },
+    {
+      "id": "disposal",
+      "order": 181,
+      "word": "disposal",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "处理；处置；清除；支配权"
+        }
+      ]
+    },
+    {
+      "id": "dissertation",
+      "order": 182,
+      "word": "dissertation",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "学位论文；专题论文；长篇论文"
+        }
+      ]
+    },
+    {
+      "id": "distinct",
+      "order": 183,
+      "word": "distinct",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明显的；清晰的；不同的；有区别的"
+        }
+      ]
+    },
+    {
+      "id": "distinguish",
+      "order": 184,
+      "word": "distinguish",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "区分；辨别；使有别于；表现杰出"
+        }
+      ]
+    },
+    {
+      "id": "distort",
+      "order": 185,
+      "word": "distort",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "扭曲；变形；歪曲；曲解"
+        }
+      ]
+    },
+    {
+      "id": "distract",
+      "order": 186,
+      "word": "distract",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使分心；分散注意力；转移注意力；打扰"
+        }
+      ]
+    },
+    {
+      "id": "distribute",
+      "order": 187,
+      "word": "distribute",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "分发；分配；分布；散布"
+        }
+      ]
+    },
+    {
+      "id": "diverse",
+      "order": 188,
+      "word": "diverse",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "多样的；不同的；多元的；各种各样的"
+        }
+      ]
+    },
+    {
+      "id": "document",
+      "order": 189,
+      "word": "document",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "文件；文档；文献；证件"
+        }
+      ]
+    },
+    {
+      "id": "domain",
+      "order": 190,
+      "word": "domain",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "领地；领土；领域；域名"
+        }
+      ]
+    },
+    {
+      "id": "domestic",
+      "order": 191,
+      "word": "domestic",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "家庭的；家用的；国内的；驯养的"
+        }
+      ]
+    },
+    {
+      "id": "dominate",
+      "order": 192,
+      "word": "dominate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "支配；主导；控制；占优势"
+        }
+      ]
+    },
+    {
+      "id": "draft",
+      "order": 193,
+      "word": "draft",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "草稿；草案；初稿；汇票"
+        }
+      ]
+    },
+    {
+      "id": "drama",
+      "order": 194,
+      "word": "drama",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "戏剧；剧作；戏剧性；戏剧性事件"
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "order": 195,
+      "word": "duration",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "持续时间；期间；时长；持续期"
+        }
+      ]
+    },
+    {
+      "id": "dynamic",
+      "order": 196,
+      "word": "dynamic",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "动力的；动态的；充满活力的；不断变化的"
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "order": 197,
+      "word": "economy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "经济；经济体；节约；节省"
+        }
+      ]
+    },
+    {
+      "id": "edit",
+      "order": 198,
+      "word": "edit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "编辑；校订；剪辑；修改"
+        }
+      ]
+    },
+    {
+      "id": "element",
+      "order": 199,
+      "word": "element",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "要素；成分；元素；因素"
+        }
+      ]
+    },
+    {
+      "id": "eliminate",
+      "order": 200,
+      "word": "eliminate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "消除；排除；淘汰；消灭"
+        }
+      ]
+    },
+    {
+      "id": "emerge",
+      "order": 201,
+      "word": "emerge",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "浮现；出现；显露；兴起"
+        }
+      ]
+    },
+    {
+      "id": "emphasis",
+      "order": 202,
+      "word": "emphasis",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "强调；重视；重点；重音"
+        }
+      ]
+    },
+    {
+      "id": "empirical",
+      "order": 203,
+      "word": "empirical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "实证的；经验的；以观察或实验为依据的；经验主义的"
+        }
+      ]
+    },
+    {
+      "id": "enable",
+      "order": 204,
+      "word": "enable",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使能够；使成为可能；使具备条件；授权"
+        }
+      ]
+    },
+    {
+      "id": "encounter",
+      "order": 205,
+      "word": "encounter",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "遇到；遭遇；碰见；面临"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "order": 206,
+      "word": "energy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "精力；活力；能量；能源"
+        }
+      ]
+    },
+    {
+      "id": "enforce",
+      "order": 207,
+      "word": "enforce",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "强制执行；实施；使生效"
+        }
+      ]
+    },
+    {
+      "id": "enhance",
+      "order": 208,
+      "word": "enhance",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提高；增强；改善；美化"
+        }
+      ]
+    },
+    {
+      "id": "enormous",
+      "order": 209,
+      "word": "enormous",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "巨大的；庞大的；极大的"
+        }
+      ]
+    },
+    {
+      "id": "ensure",
+      "order": 210,
+      "word": "ensure",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "确保；保证；保障"
+        }
+      ]
+    },
+    {
+      "id": "entity",
+      "order": 211,
+      "word": "entity",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "实体；独立存在的事物；机构"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "order": 212,
+      "word": "environment",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "环境；生存条件；自然环境"
+        }
+      ]
+    },
+    {
+      "id": "equate",
+      "order": 213,
+      "word": "equate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "把……等同于；同等看待；使相等"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "order": 214,
+      "word": "equip",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "配备；装备；使具备（知识、技能）"
+        }
+      ]
+    },
+    {
+      "id": "equivalent",
+      "order": 215,
+      "word": "equivalent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相等的；等值的；等效的；同等重要的"
+        }
+      ]
+    },
+    {
+      "id": "erode",
+      "order": 216,
+      "word": "erode",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "侵蚀；腐蚀；逐渐削弱"
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "order": 217,
+      "word": "error",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "错误；差错；误差"
+        }
+      ]
+    },
+    {
+      "id": "establish",
+      "order": 218,
+      "word": "establish",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "建立；创立；确立；证实"
+        }
+      ]
+    },
+    {
+      "id": "estate",
+      "order": 219,
+      "word": "estate",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "地产；庄园；遗产；房地产"
+        }
+      ]
+    },
+    {
+      "id": "estimate",
+      "order": 220,
+      "word": "estimate",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "估计；估算；估价"
+        }
+      ]
+    },
+    {
+      "id": "ethic",
+      "order": 221,
+      "word": "ethic",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "伦理；道德准则；道德规范；伦理学"
+        }
+      ]
+    },
+    {
+      "id": "ethnic",
+      "order": 222,
+      "word": "ethnic",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "民族的；种族的；族群的"
+        }
+      ]
+    },
+    {
+      "id": "evaluate",
+      "order": 223,
+      "word": "evaluate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "评估；评价；估算"
+        }
+      ]
+    },
+    {
+      "id": "eventual",
+      "order": 224,
+      "word": "eventual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "最终的；最后的；终将发生的"
+        }
+      ]
+    },
+    {
+      "id": "evident",
+      "order": 225,
+      "word": "evident",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明显的；显而易见的；清楚的"
+        }
+      ]
+    },
+    {
+      "id": "evolve",
+      "order": 226,
+      "word": "evolve",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "逐渐发展；演变；进化"
+        }
+      ]
+    },
+    {
+      "id": "exceed",
+      "order": 227,
+      "word": "exceed",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "超过；超出；胜过"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "order": 228,
+      "word": "exclude",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "把……排除在外；不包括；拒绝接纳"
+        }
+      ]
+    },
+    {
+      "id": "exhibit",
+      "order": 229,
+      "word": "exhibit",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "展品；陈列品；展览；物证"
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "order": 230,
+      "word": "expand",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "扩大；扩展；增加；详述"
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "order": 231,
+      "word": "expert",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "专家；行家；能手"
+        }
+      ]
+    },
+    {
+      "id": "expertise",
+      "order": 232,
+      "word": "expertise",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "专长；专门知识；专业技能"
+        }
+      ]
+    },
+    {
+      "id": "explicit",
+      "order": 233,
+      "word": "explicit",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明确的；清楚的；直白的；露骨的"
+        }
+      ]
+    },
+    {
+      "id": "exploit",
+      "order": 234,
+      "word": "exploit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "利用；开发；剥削"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "功绩；英勇行为"
+        }
+      ]
+    },
+    {
+      "id": "expose",
+      "order": 235,
+      "word": "expose",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "暴露；揭露；曝光；使接触"
+        }
+      ]
+    },
+    {
+      "id": "exposure",
+      "order": 236,
+      "word": "exposure",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "暴露；遭受；接触；曝光"
+        }
+      ]
+    },
+    {
+      "id": "external",
+      "order": 237,
+      "word": "external",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "外部的；外面的；外来的；外用的"
+        }
+      ]
+    },
+    {
+      "id": "extract",
+      "order": 238,
+      "word": "extract",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提取；提炼；摘录；拔出"
+        }
+      ]
+    },
+    {
+      "id": "facilitate",
+      "order": 239,
+      "word": "facilitate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "促进；推动；使便利"
+        }
+      ]
+    },
+    {
+      "id": "factor",
+      "order": 240,
+      "word": "factor",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "因素；要素；因子"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "order": 241,
+      "word": "feature",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "特征；特色；面部特征；专题报道"
+        }
+      ]
+    },
+    {
+      "id": "federal",
+      "order": 242,
+      "word": "federal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "联邦的；联邦制的；联邦政府的"
+        }
+      ]
+    },
+    {
+      "id": "fee",
+      "order": 243,
+      "word": "fee",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "费用；服务费；酬金；会费"
+        }
+      ]
+    },
+    {
+      "id": "file",
+      "order": 244,
+      "word": "file",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "文件；档案；文件夹；锉刀"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "order": 245,
+      "word": "final",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "最终的；最后的；决定性的"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "order": 246,
+      "word": "finance",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "财政；金融；财务；资金"
+        }
+      ]
+    },
+    {
+      "id": "finite",
+      "order": 247,
+      "word": "finite",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "有限的；有穷的；有限度的"
+        }
+      ]
+    },
+    {
+      "id": "flexible",
+      "order": 248,
+      "word": "flexible",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "灵活的；可变通的；柔韧的；易弯曲的"
+        }
+      ]
+    },
+    {
+      "id": "fluctuate",
+      "order": 249,
+      "word": "fluctuate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "波动；起伏；涨落；变化不定"
+        }
+      ]
+    },
+    {
+      "id": "fundamental",
+      "order": 250,
+      "word": "fundamental",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "至关重要的；根本的；构成必要基础的；基础的；基本的；必不可少的"
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "order": 251,
+      "word": "focus",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "焦点；中心；重点；焦距"
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "order": 252,
+      "word": "format",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "格式；版式；开本；形式"
+        }
+      ]
+    },
+    {
+      "id": "formula",
+      "order": 253,
+      "word": "formula",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "公式；化学式；配方；方案"
+        }
+      ]
+    },
+    {
+      "id": "forthcoming",
+      "order": 254,
+      "word": "forthcoming",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "即将发生的；即将出版的；现成的；乐于助人的"
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "order": 255,
+      "word": "foundation",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "基础；地基；基金会；创立"
+        }
+      ]
+    },
+    {
+      "id": "framework",
+      "order": 256,
+      "word": "framework",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "框架；结构；体系；构架"
+        }
+      ]
+    },
+    {
+      "id": "frequent",
+      "order": 257,
+      "word": "frequent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "频繁的；经常的；屡次的"
+        }
+      ]
+    },
+    {
+      "id": "function",
+      "order": 258,
+      "word": "function",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "功能；作用；职能；函数"
+        }
+      ]
+    },
+    {
+      "id": "fund",
+      "order": 259,
+      "word": "fund",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "基金；资金；专款；经费"
+        }
+      ]
+    },
+    {
+      "id": "furthermore",
+      "order": 260,
+      "word": "furthermore",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "此外；而且；再者；进一步说"
+        }
+      ]
+    },
+    {
+      "id": "galaxy",
+      "order": 261,
+      "word": "galaxy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "星系；银河系；一群杰出人物"
+        }
+      ]
+    },
+    {
+      "id": "guarantee",
+      "order": 262,
+      "word": "guarantee",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "保证；担保；确保"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "保证；担保；保障；保修单"
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "order": 263,
+      "word": "gender",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "性别；社会性别；语法性"
+        }
+      ]
+    },
+    {
+      "id": "generate",
+      "order": 264,
+      "word": "generate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "产生；生成；引起；发电"
+        }
+      ]
+    },
+    {
+      "id": "generation",
+      "order": 265,
+      "word": "generation",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "一代；一代人；产生；生成"
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "order": 266,
+      "word": "globe",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "地球；地球仪；球体"
+        }
+      ]
+    },
+    {
+      "id": "goal",
+      "order": 267,
+      "word": "goal",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "目标；目的；球门；进球"
+        }
+      ]
+    },
+    {
+      "id": "grade",
+      "order": 268,
+      "word": "grade",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "等级；级别；成绩；年级"
+        }
+      ]
+    },
+    {
+      "id": "grant",
+      "order": 269,
+      "word": "grant",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "授予；准予；拨款；承认"
+        }
+      ]
+    },
+    {
+      "id": "guideline",
+      "order": 270,
+      "word": "guideline",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "指导原则；指导方针；准则；指南"
+        }
+      ]
+    },
+    {
+      "id": "harness",
+      "order": 271,
+      "word": "harness",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "利用；驾驭；控制"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "马具；挽具"
+        }
+      ]
+    },
+    {
+      "id": "hazard",
+      "order": 272,
+      "word": "hazard",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "危险；危害；隐患；风险"
+        }
+      ]
+    },
+    {
+      "id": "hence",
+      "order": 273,
+      "word": "hence",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "因此；所以；由此；从此"
+        }
+      ]
+    },
+    {
+      "id": "hierarchy",
+      "order": 274,
+      "word": "hierarchy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "等级制度；等级体系；层级结构；领导层"
+        }
+      ]
+    },
+    {
+      "id": "highlight",
+      "order": 275,
+      "word": "highlight",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "亮点；最精彩的部分；高光时刻"
+        }
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "order": 276,
+      "word": "hypothesis",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "假设；假说；猜想"
+        }
+      ]
+    },
+    {
+      "id": "identical",
+      "order": 277,
+      "word": "identical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "完全相同的；同一的；一模一样的"
+        }
+      ]
+    },
+    {
+      "id": "identify",
+      "order": 278,
+      "word": "identify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "识别；确认；辨认；认定"
+        }
+      ]
+    },
+    {
+      "id": "ideology",
+      "order": 279,
+      "word": "ideology",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "意识形态；思想体系；观念形态"
+        }
+      ]
+    },
+    {
+      "id": "ignorant",
+      "order": 280,
+      "word": "ignorant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "无知的；愚昧的；不了解的；不知情的"
+        }
+      ]
+    },
+    {
+      "id": "illustrate",
+      "order": 281,
+      "word": "illustrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "说明；阐明；举例说明；给……加插图"
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "order": 282,
+      "word": "image",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "形象；图像；印象；雕像"
+        }
+      ]
+    },
+    {
+      "id": "immigrate",
+      "order": 283,
+      "word": "immigrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "移居（外国）；移民入境；迁入"
+        }
+      ]
+    },
+    {
+      "id": "impact",
+      "order": 284,
+      "word": "impact",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "影响；冲击；撞击；碰撞"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "order": 285,
+      "word": "implement",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "实施；执行；贯彻"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "工具；器具"
+        }
+      ]
+    },
+    {
+      "id": "implicate",
+      "order": 286,
+      "word": "implicate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "牵连；涉及；表明……有牵连；暗示"
+        }
+      ]
+    },
+    {
+      "id": "implicit",
+      "order": 287,
+      "word": "implicit",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "隐含的；含蓄的；不言明的；内隐的"
+        }
+      ]
+    },
+    {
+      "id": "imply",
+      "order": 288,
+      "word": "imply",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "暗示；暗指；意味着；表明"
+        }
+      ]
+    },
+    {
+      "id": "impose",
+      "order": 289,
+      "word": "impose",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "强加；征收；处以；实施"
+        }
+      ]
+    },
+    {
+      "id": "incentive",
+      "order": 290,
+      "word": "incentive",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "激励；刺激；鼓励；诱因"
+        }
+      ]
+    },
+    {
+      "id": "incidence",
+      "order": 291,
+      "word": "incidence",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "发生率；发病率；影响程度"
+        }
+      ]
+    },
+    {
+      "id": "incline",
+      "order": 292,
+      "word": "incline",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "倾向于；易于；倾向；倾斜"
+        }
+      ]
+    },
+    {
+      "id": "income",
+      "order": 293,
+      "word": "income",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "收入；收益；所得"
+        }
+      ]
+    },
+    {
+      "id": "incorporate",
+      "order": 294,
+      "word": "incorporate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "纳入；并入；包含；合并"
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "order": 295,
+      "word": "index",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "索引；指数；指标"
+        }
+      ]
+    },
+    {
+      "id": "indicate",
+      "order": 296,
+      "word": "indicate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "表明；显示；指出；示意"
+        }
+      ]
+    },
+    {
+      "id": "indicator",
+      "order": 297,
+      "word": "indicator",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "指标；迹象；标志；指示器"
+        }
+      ]
+    },
+    {
+      "id": "individual",
+      "order": 298,
+      "word": "individual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "个人的；个体的；单独的；独特的"
+        }
+      ]
+    },
+    {
+      "id": "induce",
+      "order": 299,
+      "word": "induce",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "劝使；诱导；促使；引起"
+        }
+      ]
+    },
+    {
+      "id": "inevitable",
+      "order": 300,
+      "word": "inevitable",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "不可避免的；必然的；必定的"
+        }
+      ]
+    },
+    {
+      "id": "infer",
+      "order": 301,
+      "word": "infer",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "推断；推论；推定"
+        }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "order": 302,
+      "word": "infrastructure",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "基础设施；基础结构；公共设施"
+        }
+      ]
+    },
+    {
+      "id": "inherent",
+      "order": 303,
+      "word": "inherent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "固有的；内在的；与生俱来的；本质的"
+        }
+      ]
+    },
+    {
+      "id": "inhibit",
+      "order": 304,
+      "word": "inhibit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "抑制；阻止；妨碍；约束"
+        }
+      ]
+    },
+    {
+      "id": "initial",
+      "order": 305,
+      "word": "initial",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "最初的；开始的；初始的"
+        }
+      ]
+    },
+    {
+      "id": "initiate",
+      "order": 306,
+      "word": "initiate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "发起；开始；启动；创始"
+        }
+      ]
+    },
+    {
+      "id": "injure",
+      "order": 307,
+      "word": "injure",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "伤害；使受伤；损害；损伤"
+        }
+      ]
+    },
+    {
+      "id": "innovate",
+      "order": 308,
+      "word": "innovate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "创新；革新；引入新事物"
+        }
+      ]
+    },
+    {
+      "id": "input",
+      "order": 309,
+      "word": "input",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "输入；投入；投入的资源（或信息）"
+        }
+      ]
+    },
+    {
+      "id": "insert",
+      "order": 310,
+      "word": "insert",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "插入；嵌入；插进；把……放入"
+        }
+      ]
+    },
+    {
+      "id": "insight",
+      "order": 311,
+      "word": "insight",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "洞察力；洞见；深刻理解"
+        }
+      ]
+    },
+    {
+      "id": "inspect",
+      "order": 312,
+      "word": "inspect",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "检查；视察；仔细查看"
+        }
+      ]
+    },
+    {
+      "id": "instance",
+      "order": 313,
+      "word": "instance",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "实例；例子；事例；情况"
+        }
+      ]
+    },
+    {
+      "id": "institute",
+      "order": 314,
+      "word": "institute",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "研究所；学院；学会；机构"
+        }
+      ]
+    },
+    {
+      "id": "instruct",
+      "order": 315,
+      "word": "instruct",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "指示；命令；指导；教授"
+        }
+      ]
+    },
+    {
+      "id": "instrument",
+      "order": 316,
+      "word": "instrument",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "仪器；器械；工具；乐器"
+        }
+      ]
+    },
+    {
+      "id": "integral",
+      "order": 317,
+      "word": "integral",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "必不可少的；构成整体所必需的；完整的；积分的"
+        }
+      ]
+    },
+    {
+      "id": "integrate",
+      "order": 318,
+      "word": "integrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "整合；使合并；使融入；使成为一体"
+        }
+      ]
+    },
+    {
+      "id": "integrity",
+      "order": 319,
+      "word": "integrity",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "正直；诚实；诚信；完整"
+        }
+      ]
+    },
+    {
+      "id": "intelligence",
+      "order": 320,
+      "word": "intelligence",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "智力；智能；理解力；情报"
+        }
+      ]
+    },
+    {
+      "id": "intense",
+      "order": 321,
+      "word": "intense",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "强烈的；剧烈的；极度的；紧张激烈的"
+        }
+      ]
+    },
+    {
+      "id": "interact",
+      "order": 322,
+      "word": "interact",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "互动；相互作用；相互影响"
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "order": 323,
+      "word": "intermediate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "中间的；中级的；中等的；介于两者之间的"
+        }
+      ]
+    },
+    {
+      "id": "internal",
+      "order": 324,
+      "word": "internal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "内部的；体内的；国内的；内在的"
+        }
+      ]
+    },
+    {
+      "id": "interpret",
+      "order": 325,
+      "word": "interpret",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "解释；阐释；理解；口译"
+        }
+      ]
+    },
+    {
+      "id": "interval",
+      "order": 326,
+      "word": "interval",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "间隔；间隙；幕间休息"
+        }
+      ]
+    },
+    {
+      "id": "intervene",
+      "order": 327,
+      "word": "intervene",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "介入；干预；调停；介于其间"
+        }
+      ]
+    },
+    {
+      "id": "intrinsic",
+      "order": 328,
+      "word": "intrinsic",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "固有的；内在的；本质的"
+        }
+      ]
+    },
+    {
+      "id": "invest",
+      "order": 329,
+      "word": "invest",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "投资；投入（时间、精力等）；授予（权力等）"
+        }
+      ]
+    },
+    {
+      "id": "investigate",
+      "order": 330,
+      "word": "investigate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "调查；侦查；研究；查明"
+        }
+      ]
+    },
+    {
+      "id": "invoke",
+      "order": 331,
+      "word": "invoke",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "援引；诉诸；调用；唤起"
+        }
+      ]
+    },
+    {
+      "id": "involve",
+      "order": 332,
+      "word": "involve",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "涉及；包含；需要；使参与"
+        }
+      ]
+    },
+    {
+      "id": "isolate",
+      "order": 333,
+      "word": "isolate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "隔离；孤立；分离；分离出"
+        }
+      ]
+    },
+    {
+      "id": "issue",
+      "order": 334,
+      "word": "issue",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "议题；问题；发行；（报刊的）一期；流出"
+        }
+      ]
+    },
+    {
+      "id": "item",
+      "order": 335,
+      "word": "item",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "条目；项目；物品；一则（新闻）"
+        }
+      ]
+    },
+    {
+      "id": "jeopardize",
+      "order": 336,
+      "word": "jeopardize",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "危及；损害；使……陷入危险"
+        }
+      ]
+    },
+    {
+      "id": "journal",
+      "order": 337,
+      "word": "journal",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "期刊；杂志；学报；日志"
+        }
+      ]
+    },
+    {
+      "id": "justify",
+      "order": 338,
+      "word": "justify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "证明……有理；为……辩护；使正当"
+        }
+      ]
+    },
+    {
+      "id": "label",
+      "order": 339,
+      "word": "label",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "标签；标牌；标记；称谓"
+        }
+      ]
+    },
+    {
+      "id": "labour",
+      "order": 340,
+      "word": "labour",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "劳动；劳作；劳工；工党"
+        }
+      ]
+    },
+    {
+      "id": "layer",
+      "order": 341,
+      "word": "layer",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "层；层次；薄层；阶层；表层"
+        }
+      ]
+    },
+    {
+      "id": "lecture",
+      "order": 342,
+      "word": "lecture",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "讲座；讲课；演讲；训斥"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "order": 343,
+      "word": "legal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "法律的；法定的；合法的"
+        }
+      ]
+    },
+    {
+      "id": "legislate",
+      "order": 344,
+      "word": "legislate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "立法；制定法律；通过法律"
+        }
+      ]
+    },
+    {
+      "id": "lengthy",
+      "order": 345,
+      "word": "lengthy",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "漫长的；冗长的；长篇的；长期的"
+        }
+      ]
+    },
+    {
+      "id": "levy",
+      "order": 346,
+      "word": "levy",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "征收（税、费）；征税；强征"
+        }
+      ]
+    },
+    {
+      "id": "liberal",
+      "order": 347,
+      "word": "liberal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "开明的；宽容的；自由的；自由主义的"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "order": 348,
+      "word": "license",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "许可证；执照；准许；牌照"
+        }
+      ]
+    },
+    {
+      "id": "likewise",
+      "order": 349,
+      "word": "likewise",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "同样地；照样；也；类似地"
+        }
+      ]
+    },
+    {
+      "id": "link",
+      "order": 350,
+      "word": "link",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "联系；纽带；链环；连接"
+        }
+      ]
+    },
+    {
+      "id": "locate",
+      "order": 351,
+      "word": "locate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "定位；查明……的位置；位于；设置于"
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "order": 352,
+      "word": "logic",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "逻辑；逻辑学；推理；道理"
+        }
+      ]
+    },
+    {
+      "id": "maintain",
+      "order": 353,
+      "word": "maintain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "维持；保持；维护；坚持认为"
+        }
+      ]
+    },
+    {
+      "id": "major",
+      "order": 354,
+      "word": "major",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "主要的；重大的；较大的；主修的"
+        }
+      ]
+    },
+    {
+      "id": "manipulate",
+      "order": 355,
+      "word": "manipulate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "操纵；控制；熟练操作；处理"
+        }
+      ]
+    },
+    {
+      "id": "manual",
+      "order": 356,
+      "word": "manual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "手工的；用手的；手动的；体力的"
+        }
+      ]
+    },
+    {
+      "id": "margin",
+      "order": 357,
+      "word": "margin",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "页边空白；边缘；余地；利润率；差额"
+        }
+      ]
+    },
+    {
+      "id": "mature",
+      "order": 358,
+      "word": "mature",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "成熟的；发育完全的；成年人的；到期的"
+        }
+      ]
+    },
+    {
+      "id": "maximize",
+      "order": 359,
+      "word": "maximize",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使最大化；最大限度地增加；充分利用"
+        }
+      ]
+    },
+    {
+      "id": "mechanism",
+      "order": 360,
+      "word": "mechanism",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "机制；机理；机械装置；途径"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "order": 361,
+      "word": "media",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "媒体；传媒；媒介；大众传播工具"
+        }
+      ]
+    },
+    {
+      "id": "mediate",
+      "order": 362,
+      "word": "mediate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "调停；调解；斡旋；居中促成"
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "order": 363,
+      "word": "medical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "医学的；医疗的；内科的；医务的"
+        }
+      ]
+    },
+    {
+      "id": "medium",
+      "order": 364,
+      "word": "medium",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "媒介；手段；媒体；介质"
+        }
+      ]
+    },
+    {
+      "id": "mental",
+      "order": 365,
+      "word": "mental",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "心理的；精神的；智力的；脑力的"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "order": 366,
+      "word": "method",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "方法；办法；方式；途径"
+        }
+      ]
+    },
+    {
+      "id": "migrate",
+      "order": 367,
+      "word": "migrate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "迁移；移居；迁徙；转移"
+        }
+      ]
+    },
+    {
+      "id": "military",
+      "order": 368,
+      "word": "military",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "军事的；军用的；军队的；军人的"
+        }
+      ]
+    },
+    {
+      "id": "minimal",
+      "order": 369,
+      "word": "minimal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "极少的；最低限度的；最小的；微不足道的"
+        }
+      ]
+    },
+    {
+      "id": "minimize",
+      "order": 370,
+      "word": "minimize",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使最小化；尽量减少；把……降到最低；贬低"
+        }
+      ]
+    },
+    {
+      "id": "minimum",
+      "order": 371,
+      "word": "minimum",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "最小值；最低限度；最低点；最少量"
+        }
+      ]
+    },
+    {
+      "id": "ministry",
+      "order": 372,
+      "word": "ministry",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "（政府的）部；政府部门；牧师职务；神职"
+        }
+      ]
+    },
+    {
+      "id": "minor",
+      "order": 373,
+      "word": "minor",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "较小的；次要的；轻微的；未成年的；辅修的"
+        }
+      ]
+    },
+    {
+      "id": "mode",
+      "order": 374,
+      "word": "mode",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "方式；模式；状态；调式"
+        }
+      ]
+    },
+    {
+      "id": "modify",
+      "order": 375,
+      "word": "modify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "修改；调整；改动；修饰"
+        }
+      ]
+    },
+    {
+      "id": "monitor",
+      "order": 376,
+      "word": "monitor",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "监测仪；监控器；显示器；班长"
+        }
+      ]
+    },
+    {
+      "id": "mortality",
+      "order": 377,
+      "word": "mortality",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "死亡率；死亡人数；必死性；死亡"
+        }
+      ]
+    },
+    {
+      "id": "motive",
+      "order": 378,
+      "word": "motive",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "动机；目的；原因；缘由"
+        }
+      ]
+    },
+    {
+      "id": "mutual",
+      "order": 379,
+      "word": "mutual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相互的；彼此的；共同的；互惠的"
+        }
+      ]
+    },
+    {
+      "id": "negate",
+      "order": 380,
+      "word": "negate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "否定；否认；使无效；抵消"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "order": 381,
+      "word": "negative",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "否定的；负面的；消极的；阴性的；负的"
+        }
+      ]
+    },
+    {
+      "id": "network",
+      "order": 382,
+      "word": "network",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "网络；网状系统；关系网；广播网"
+        }
+      ]
+    },
+    {
+      "id": "neutral",
+      "order": 383,
+      "word": "neutral",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "中立的；不偏不倚的；中性的；不带感情的"
+        }
+      ]
+    },
+    {
+      "id": "nevertheless",
+      "order": 384,
+      "word": "nevertheless",
+      "senses": [
+        {
+          "pos": [
+            "adv.",
+            "conj."
+          ],
+          "zh": "然而；不过；尽管如此；仍然"
+        }
+      ]
+    },
+    {
+      "id": "nonetheless",
+      "order": 385,
+      "word": "nonetheless",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "尽管如此；然而；不过；仍然"
+        }
+      ]
+    },
+    {
+      "id": "norm",
+      "order": 386,
+      "word": "norm",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "标准；规范；常态；准则"
+        }
+      ]
+    },
+    {
+      "id": "normal",
+      "order": 387,
+      "word": "normal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "正常的；通常的；常规的；正规的"
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "order": 388,
+      "word": "notion",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "观念；概念；看法；想法"
+        }
+      ]
+    },
+    {
+      "id": "notwithstanding",
+      "order": 389,
+      "word": "notwithstanding",
+      "senses": [
+        {
+          "pos": [
+            "prep."
+          ],
+          "zh": "尽管；虽然；不顾"
+        },
+        {
+          "pos": [
+            "conj."
+          ],
+          "zh": "虽然；尽管"
+        },
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "然而；不过；尽管如此"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "order": 390,
+      "word": "novel",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "小说；长篇小说"
+        },
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "新颖的；新奇的；不寻常的"
+        }
+      ]
+    },
+    {
+      "id": "nuclear",
+      "order": 391,
+      "word": "nuclear",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "原子核的；核能的；核武器的；核心的"
+        }
+      ]
+    },
+    {
+      "id": "numerous",
+      "order": 392,
+      "word": "numerous",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "许多的；众多的；大量的"
+        }
+      ]
+    },
+    {
+      "id": "objective",
+      "order": 393,
+      "word": "objective",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "客观的；无偏见的；公正的"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "目标；目的；宾格"
+        }
+      ]
+    },
+    {
+      "id": "obtain",
+      "order": 394,
+      "word": "obtain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "获得；取得；得到；获取"
+        }
+      ]
+    },
+    {
+      "id": "obvious",
+      "order": 395,
+      "word": "obvious",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明显的；显而易见的；容易理解的；明摆着的"
+        }
+      ]
+    },
+    {
+      "id": "occupation",
+      "order": 396,
+      "word": "occupation",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "职业；行业；占领；居住"
+        }
+      ]
+    },
+    {
+      "id": "occupy",
+      "order": 397,
+      "word": "occupy",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "占据；占用；占领；居住；使忙于"
+        }
+      ]
+    },
+    {
+      "id": "occur",
+      "order": 398,
+      "word": "occur",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "发生；出现；存在；（想法）被想到"
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "order": 399,
+      "word": "odd",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "奇怪的；古怪的；奇数的；零星的"
+        }
+      ]
+    },
+    {
+      "id": "offset",
+      "order": 400,
+      "word": "offset",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "抵消；弥补；补偿；平衡"
+        }
+      ]
+    },
+    {
+      "id": "ongoing",
+      "order": 401,
+      "word": "ongoing",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "持续进行的；正在进行的；不断发展的；持续的"
+        }
+      ]
+    },
+    {
+      "id": "option",
+      "order": 402,
+      "word": "option",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "选择；选择权；选项；可选择的事物"
+        }
+      ]
+    },
+    {
+      "id": "orient",
+      "order": 403,
+      "word": "orient",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使适应；使熟悉情况；确定方位；朝向"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "东方（尤指东亚）"
+        }
+      ]
+    },
+    {
+      "id": "outcome",
+      "order": 404,
+      "word": "outcome",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "结果；结局；后果；效果"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "order": 405,
+      "word": "output",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "产量；产出；输出；输出功率"
+        }
+      ]
+    },
+    {
+      "id": "overall",
+      "order": 406,
+      "word": "overall",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "总体的；全面的；全部的"
+        },
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "总的来说；总体上"
+        }
+      ]
+    },
+    {
+      "id": "overlap",
+      "order": 407,
+      "word": "overlap",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "重叠；部分重合；交叠；交叉"
+        }
+      ]
+    },
+    {
+      "id": "overseas",
+      "order": 408,
+      "word": "overseas",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "海外的；国外的；外国的"
+        },
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "在海外；在国外；向国外"
+        }
+      ]
+    },
+    {
+      "id": "panel",
+      "order": 409,
+      "word": "panel",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "面板；嵌板；专门小组"
+        }
+      ]
+    },
+    {
+      "id": "paradigm",
+      "order": 410,
+      "word": "paradigm",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "范式；典范；词形变化表"
+        }
+      ]
+    },
+    {
+      "id": "paragraph",
+      "order": 411,
+      "word": "paragraph",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "段落；自然段；报纸短讯"
+        }
+      ]
+    },
+    {
+      "id": "parallel",
+      "order": 412,
+      "word": "parallel",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "平行的；类似的；同时发生的"
+        }
+      ]
+    },
+    {
+      "id": "parameter",
+      "order": 413,
+      "word": "parameter",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "参数；参量；可变因素"
+        }
+      ]
+    },
+    {
+      "id": "participate",
+      "order": 414,
+      "word": "participate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "参加；参与；加入其中"
+        }
+      ]
+    },
+    {
+      "id": "partner",
+      "order": 415,
+      "word": "partner",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "伙伴；搭档；合伙人；配偶"
+        }
+      ]
+    },
+    {
+      "id": "passive",
+      "order": 416,
+      "word": "passive",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "被动的；消极的；顺从的"
+        }
+      ]
+    },
+    {
+      "id": "perceive",
+      "order": 417,
+      "word": "perceive",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "察觉；感知；认为"
+        }
+      ]
+    },
+    {
+      "id": "perception",
+      "order": 418,
+      "word": "perception",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "知觉；感知；认识；看法"
+        }
+      ]
+    },
+    {
+      "id": "perform",
+      "order": 419,
+      "word": "perform",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "执行；履行；表演；表现"
+        }
+      ]
+    },
+    {
+      "id": "period",
+      "order": 420,
+      "word": "period",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "时期；阶段；周期；句号"
+        }
+      ]
+    },
+    {
+      "id": "persist",
+      "order": 421,
+      "word": "persist",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "坚持；执着；持续存在"
+        }
+      ]
+    },
+    {
+      "id": "perspective",
+      "order": 422,
+      "word": "perspective",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "视角；观点；透视法"
+        }
+      ]
+    },
+    {
+      "id": "phase",
+      "order": 423,
+      "word": "phase",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "阶段；时期；相位"
+        }
+      ]
+    },
+    {
+      "id": "phenomenon",
+      "order": 424,
+      "word": "phenomenon",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "现象；奇迹；非凡的人（或事物）"
+        }
+      ]
+    },
+    {
+      "id": "philosophy",
+      "order": 425,
+      "word": "philosophy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "哲学；哲理；人生哲学；处世原则"
+        }
+      ]
+    },
+    {
+      "id": "physical",
+      "order": 426,
+      "word": "physical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "物质的；身体的；物理的；有形的"
+        }
+      ]
+    },
+    {
+      "id": "plagiarism",
+      "order": 427,
+      "word": "plagiarism",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "抄袭；剽窃；剽窃作品"
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "order": 428,
+      "word": "plus",
+      "senses": [
+        {
+          "pos": [
+            "prep."
+          ],
+          "zh": "加；加上；外加；除…之外还有"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "order": 429,
+      "word": "policy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "政策；方针；策略；保险单"
+        }
+      ]
+    },
+    {
+      "id": "portion",
+      "order": 430,
+      "word": "portion",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "部分；份额；一份；配给量"
+        }
+      ]
+    },
+    {
+      "id": "pose",
+      "order": 431,
+      "word": "pose",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "摆姿势；造成；提出"
+        }
+      ]
+    },
+    {
+      "id": "positive",
+      "order": 432,
+      "word": "positive",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "明确的；肯定的；积极的；阳性的"
+        }
+      ]
+    },
+    {
+      "id": "potential",
+      "order": 433,
+      "word": "potential",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "潜在的；可能的；有潜力的"
+        }
+      ]
+    },
+    {
+      "id": "practitioner",
+      "order": 434,
+      "word": "practitioner",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "从业者；执业者；实践者"
+        }
+      ]
+    },
+    {
+      "id": "precede",
+      "order": 435,
+      "word": "precede",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "先于；在…之前；领先"
+        }
+      ]
+    },
+    {
+      "id": "precise",
+      "order": 436,
+      "word": "precise",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "精确的；准确的；确切的"
+        }
+      ]
+    },
+    {
+      "id": "predict",
+      "order": 437,
+      "word": "predict",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "预测；预言；预报"
+        }
+      ]
+    },
+    {
+      "id": "predominant",
+      "order": 438,
+      "word": "predominant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "占主导地位的；占优势的；普遍的"
+        }
+      ]
+    },
+    {
+      "id": "preliminary",
+      "order": 439,
+      "word": "preliminary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "初步的；预备的；开端的"
+        }
+      ]
+    },
+    {
+      "id": "presume",
+      "order": 440,
+      "word": "presume",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "假定；推测；擅自"
+        }
+      ]
+    },
+    {
+      "id": "prevalent",
+      "order": 441,
+      "word": "prevalent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "流行的；普遍的；盛行的"
+        }
+      ]
+    },
+    {
+      "id": "previous",
+      "order": 442,
+      "word": "previous",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "以前的；先前的；上一个的"
+        }
+      ]
+    },
+    {
+      "id": "primary",
+      "order": 443,
+      "word": "primary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "主要的；首要的；最初的；初级的"
+        }
+      ]
+    },
+    {
+      "id": "prime",
+      "order": 444,
+      "word": "prime",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "首要的；主要的；基本的；最佳的"
+        }
+      ]
+    },
+    {
+      "id": "principal",
+      "order": 445,
+      "word": "principal",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "主要的；首要的；第一位的"
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "order": 446,
+      "word": "principle",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "原理；原则；准则；公理"
+        }
+      ]
+    },
+    {
+      "id": "prior",
+      "order": 447,
+      "word": "prior",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "先前的；在前的；优先的"
+        }
+      ]
+    },
+    {
+      "id": "priority",
+      "order": 448,
+      "word": "priority",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "优先；优先事项；优先权"
+        }
+      ]
+    },
+    {
+      "id": "proceed",
+      "order": 449,
+      "word": "proceed",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "继续进行；接着做；前往"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "order": 450,
+      "word": "process",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "过程；进程；程序；流程"
+        }
+      ]
+    },
+    {
+      "id": "professional",
+      "order": 451,
+      "word": "professional",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "专业的；职业的；内行的"
+        }
+      ]
+    },
+    {
+      "id": "prohibit",
+      "order": 452,
+      "word": "prohibit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "禁止；阻止；不准"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "order": 453,
+      "word": "project",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "项目；工程；计划；课题"
+        }
+      ]
+    },
+    {
+      "id": "promote",
+      "order": 454,
+      "word": "promote",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "促进；推动；提升；宣传"
+        }
+      ]
+    },
+    {
+      "id": "proportion",
+      "order": 455,
+      "word": "proportion",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "比例；份额；部分"
+        }
+      ]
+    },
+    {
+      "id": "propose",
+      "order": 456,
+      "word": "propose",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提议；建议；提出；求婚"
+        }
+      ]
+    },
+    {
+      "id": "proposal",
+      "order": 457,
+      "word": "proposal",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "提议；建议；提案；求婚"
+        }
+      ]
+    },
+    {
+      "id": "prospect",
+      "order": 458,
+      "word": "prospect",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "前景；可能性；展望；景色"
+        }
+      ]
+    },
+    {
+      "id": "protocol",
+      "order": 459,
+      "word": "protocol",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "外交礼仪；规程；协议；议定书"
+        }
+      ]
+    },
+    {
+      "id": "psychology",
+      "order": 460,
+      "word": "psychology",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "心理学；心理；心理特点"
+        }
+      ]
+    },
+    {
+      "id": "publication",
+      "order": 461,
+      "word": "publication",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "出版；发行；出版物"
+        }
+      ]
+    },
+    {
+      "id": "publish",
+      "order": 462,
+      "word": "publish",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "出版；发行；发表；公布"
+        }
+      ]
+    },
+    {
+      "id": "purchase",
+      "order": 463,
+      "word": "purchase",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "购买；采购；所购之物"
+        }
+      ]
+    },
+    {
+      "id": "pursue",
+      "order": 464,
+      "word": "pursue",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "追求；从事；追赶；追捕"
+        }
+      ]
+    },
+    {
+      "id": "qualitative",
+      "order": 465,
+      "word": "qualitative",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "定性的；与质量有关的"
+        }
+      ]
+    },
+    {
+      "id": "quote",
+      "order": 466,
+      "word": "quote",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "引用；引述；引证；报价"
+        }
+      ]
+    },
+    {
+      "id": "radical",
+      "order": 467,
+      "word": "radical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "根本的；激进的；彻底的"
+        }
+      ]
+    },
+    {
+      "id": "rampant",
+      "order": 468,
+      "word": "rampant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "猖獗的；肆虐的；蔓延的；无节制的"
+        }
+      ]
+    },
+    {
+      "id": "random",
+      "order": 469,
+      "word": "random",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "随机的；任意的；随意的"
+        }
+      ]
+    },
+    {
+      "id": "range",
+      "order": 470,
+      "word": "range",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "范围；幅度；一系列；山脉"
+        }
+      ]
+    },
+    {
+      "id": "ratio",
+      "order": 471,
+      "word": "ratio",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "比率；比例；比值"
+        }
+      ]
+    },
+    {
+      "id": "rational",
+      "order": 472,
+      "word": "rational",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "理性的；理智的；合理的"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "order": 473,
+      "word": "react",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "作出反应；回应；起化学反应"
+        }
+      ]
+    },
+    {
+      "id": "recognize",
+      "order": 474,
+      "word": "recognize",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "认出；识别；承认；认可"
+        }
+      ]
+    },
+    {
+      "id": "recover",
+      "order": 475,
+      "word": "recover",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "找回；收回；恢复；康复"
+        }
+      ]
+    },
+    {
+      "id": "refine",
+      "order": 476,
+      "word": "refine",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提炼；精炼；纯化；改进"
+        }
+      ]
+    },
+    {
+      "id": "regime",
+      "order": 477,
+      "word": "regime",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "政权；政体；统治制度；管理体制"
+        }
+      ]
+    },
+    {
+      "id": "region",
+      "order": 478,
+      "word": "region",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "地区；区域；部位；范围"
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "order": 479,
+      "word": "register",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "登记簿；名册；登记；语域"
+        }
+      ]
+    },
+    {
+      "id": "regulate",
+      "order": 480,
+      "word": "regulate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "管理；监管；调节；控制"
+        }
+      ]
+    },
+    {
+      "id": "reinforce",
+      "order": 481,
+      "word": "reinforce",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "加强；加固；强化；增援"
+        }
+      ]
+    },
+    {
+      "id": "reject",
+      "order": 482,
+      "word": "reject",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "拒绝；否决；驳回；排斥"
+        }
+      ]
+    },
+    {
+      "id": "relax",
+      "order": 483,
+      "word": "relax",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "放松；缓和；放宽；休息"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "order": 484,
+      "word": "release",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "释放；放走；发布；发行"
+        }
+      ]
+    },
+    {
+      "id": "relevant",
+      "order": 485,
+      "word": "relevant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相关的；有关的；切题的"
+        }
+      ]
+    },
+    {
+      "id": "reluctance",
+      "order": 486,
+      "word": "reluctance",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "不情愿；勉强；不乐意；抵触情绪"
+        }
+      ]
+    },
+    {
+      "id": "rely",
+      "order": 487,
+      "word": "rely",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "依靠；依赖；信赖；指望"
+        }
+      ]
+    },
+    {
+      "id": "remove",
+      "order": 488,
+      "word": "remove",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "移开；移除；去掉；免职"
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "order": 489,
+      "word": "render",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "使成为；使处于某种状态；提供；呈现"
+        }
+      ]
+    },
+    {
+      "id": "replicate",
+      "order": 490,
+      "word": "replicate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "复制；重复；重现"
+        }
+      ]
+    },
+    {
+      "id": "require",
+      "order": 491,
+      "word": "require",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "需要；要求；规定"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "order": 492,
+      "word": "research",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "研究；调查；研究活动"
+        }
+      ]
+    },
+    {
+      "id": "reside",
+      "order": 493,
+      "word": "reside",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "居住；定居；存在于；属于"
+        }
+      ]
+    },
+    {
+      "id": "resolve",
+      "order": 494,
+      "word": "resolve",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "解决；决心；决意；决定"
+        }
+      ]
+    },
+    {
+      "id": "resource",
+      "order": 495,
+      "word": "resource",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "资源；财力；资料；谋略"
+        }
+      ]
+    },
+    {
+      "id": "restore",
+      "order": 496,
+      "word": "restore",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "恢复；修复；归还；重建"
+        }
+      ]
+    },
+    {
+      "id": "restrain",
+      "order": 497,
+      "word": "restrain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "抑制；约束；克制；阻止"
+        }
+      ]
+    },
+    {
+      "id": "restrict",
+      "order": 498,
+      "word": "restrict",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "限制；限定；约束；制约"
+        }
+      ]
+    },
+    {
+      "id": "retain",
+      "order": 499,
+      "word": "retain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "保留；保持；保有；留住"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "order": 500,
+      "word": "reveal",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "揭示；显示；透露；展现"
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "order": 501,
+      "word": "revenue",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "收入；收益；财政收入；税收"
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "order": 502,
+      "word": "reverse",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相反的；反向的；倒退的"
+        }
+      ]
+    },
+    {
+      "id": "revise",
+      "order": 503,
+      "word": "revise",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "修订；修改；复查；复习"
+        }
+      ]
+    },
+    {
+      "id": "revolution",
+      "order": 504,
+      "word": "revolution",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "革命；变革；旋转；公转"
+        }
+      ]
+    },
+    {
+      "id": "rigid",
+      "order": 505,
+      "word": "rigid",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "僵硬的；坚硬的；死板的；严格的"
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "order": 506,
+      "word": "role",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "角色；作用；职责；地位"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "order": 507,
+      "word": "route",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "路线；路径；航线；途径"
+        }
+      ]
+    },
+    {
+      "id": "scenario",
+      "order": 508,
+      "word": "scenario",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "剧情梗概；剧本大纲；设想；可能发生的情况"
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "order": 509,
+      "word": "schedule",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "日程安排；时间表；计划表；进度表"
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "order": 510,
+      "word": "scheme",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "计划；方案；体系；阴谋"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "order": 511,
+      "word": "scope",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "范围；领域；机会；余地"
+        }
+      ]
+    },
+    {
+      "id": "section",
+      "order": 512,
+      "word": "section",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "部分；章节；部门；剖面"
+        }
+      ]
+    },
+    {
+      "id": "sector",
+      "order": 513,
+      "word": "sector",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "部门；行业；领域；扇形"
+        }
+      ]
+    },
+    {
+      "id": "secure",
+      "order": 514,
+      "word": "secure",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "安全的；牢固的；安心的；有把握的"
+        }
+      ]
+    },
+    {
+      "id": "seek",
+      "order": 515,
+      "word": "seek",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "寻找；寻求；谋求；争取"
+        }
+      ]
+    },
+    {
+      "id": "select",
+      "order": 516,
+      "word": "select",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "挑选；选择；选拔"
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "order": 517,
+      "word": "sequence",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "顺序；序列；一系列；连续"
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "order": 518,
+      "word": "series",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "一系列；连续；系列；丛书"
+        }
+      ]
+    },
+    {
+      "id": "sex",
+      "order": 519,
+      "word": "sex",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "性别；性；性行为"
+        }
+      ]
+    },
+    {
+      "id": "shift",
+      "order": 520,
+      "word": "shift",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "转移；移动；转变；改变"
+        }
+      ]
+    },
+    {
+      "id": "significant",
+      "order": 521,
+      "word": "significant",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "重要的；重大的；显著的；有意义的"
+        }
+      ]
+    },
+    {
+      "id": "similar",
+      "order": 522,
+      "word": "similar",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "相似的；类似的；相仿的"
+        }
+      ]
+    },
+    {
+      "id": "simulate",
+      "order": 523,
+      "word": "simulate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "模拟；假装；模仿"
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "order": 524,
+      "word": "site",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "地点；场地；遗址；网站"
+        }
+      ]
+    },
+    {
+      "id": "so-called",
+      "order": 525,
+      "word": "so-called",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "所谓的；号称的；被称作的"
+        }
+      ]
+    },
+    {
+      "id": "sole",
+      "order": 526,
+      "word": "sole",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "唯一的；单独的"
+        },
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "鳎鱼；鞋底"
+        }
+      ]
+    },
+    {
+      "id": "solid",
+      "order": 527,
+      "word": "solid",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "固体的；坚固的；结实的；可靠的"
+        }
+      ]
+    },
+    {
+      "id": "somewhat",
+      "order": 528,
+      "word": "somewhat",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "有点；稍微；在某种程度上"
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "order": 529,
+      "word": "source",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "来源；出处；源头；资料来源"
+        }
+      ]
+    },
+    {
+      "id": "specific",
+      "order": 530,
+      "word": "specific",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "具体的；明确的；特定的；特有的"
+        }
+      ]
+    },
+    {
+      "id": "specify",
+      "order": 531,
+      "word": "specify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "明确说明；具体指定；规定"
+        }
+      ]
+    },
+    {
+      "id": "sphere",
+      "order": 532,
+      "word": "sphere",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "领域；范围；球体；球面"
+        }
+      ]
+    },
+    {
+      "id": "stable",
+      "order": 533,
+      "word": "stable",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "稳定的；稳固的；牢固的；可靠的"
+        }
+      ]
+    },
+    {
+      "id": "starvation",
+      "order": 534,
+      "word": "starvation",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "饥饿；挨饿；饿死"
+        }
+      ]
+    },
+    {
+      "id": "statistic",
+      "order": 535,
+      "word": "statistic",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "统计数字；统计资料；统计量"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "order": 536,
+      "word": "status",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "地位；身份；状态；现状"
+        }
+      ]
+    },
+    {
+      "id": "stipulate",
+      "order": 537,
+      "word": "stipulate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "规定；约定；明确要求"
+        }
+      ]
+    },
+    {
+      "id": "straightforward",
+      "order": 538,
+      "word": "straightforward",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "坦率的；直率的；简单的；易懂的"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "order": 539,
+      "word": "strategy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "战略；策略；方针；规划"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "order": 540,
+      "word": "stress",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "压力；紧张；强调；重音"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "order": 541,
+      "word": "structure",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "结构；构造；组织；建筑物"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "order": 542,
+      "word": "style",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "风格；文体；方式；样式"
+        }
+      ]
+    },
+    {
+      "id": "submit",
+      "order": 543,
+      "word": "submit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "提交；呈交；服从；屈服"
+        }
+      ]
+    },
+    {
+      "id": "subordinate",
+      "order": 544,
+      "word": "subordinate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "下级的；从属的；次要的"
+        }
+      ]
+    },
+    {
+      "id": "subsequent",
+      "order": 545,
+      "word": "subsequent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "随后的；后来的；接着的"
+        }
+      ]
+    },
+    {
+      "id": "subsidy",
+      "order": 546,
+      "word": "subsidy",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "补贴；补助金；津贴"
+        }
+      ]
+    },
+    {
+      "id": "supervise",
+      "order": 547,
+      "word": "supervise",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "监督；监管；指导；管理"
+        }
+      ]
+    },
+    {
+      "id": "substitute",
+      "order": 548,
+      "word": "substitute",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "替代品；代替者；替补；代用品"
+        }
+      ]
+    },
+    {
+      "id": "successor",
+      "order": 549,
+      "word": "successor",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "继任者；接班人；后继者；后续事物"
+        }
+      ]
+    },
+    {
+      "id": "sufficient",
+      "order": 550,
+      "word": "sufficient",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "足够的；充分的；充足的"
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "order": 551,
+      "word": "sum",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "总数；总和；金额；算术题"
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "order": 552,
+      "word": "summary",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "摘要；总结；概要；概述"
+        }
+      ]
+    },
+    {
+      "id": "supplement",
+      "order": 553,
+      "word": "supplement",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "补充物；增补；补充；附录"
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "order": 554,
+      "word": "survey",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "调查；勘测；细看；纵览"
+        }
+      ]
+    },
+    {
+      "id": "survive",
+      "order": 555,
+      "word": "survive",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "生存；存活；幸存；延续"
+        }
+      ]
+    },
+    {
+      "id": "suspend",
+      "order": 556,
+      "word": "suspend",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "暂停；中止；悬挂；停职"
+        }
+      ]
+    },
+    {
+      "id": "sustain",
+      "order": 557,
+      "word": "sustain",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "维持；支撑；承受；持续"
+        }
+      ]
+    },
+    {
+      "id": "symbol",
+      "order": 558,
+      "word": "symbol",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "象征；标志；符号；记号"
+        }
+      ]
+    },
+    {
+      "id": "tape",
+      "order": 559,
+      "word": "tape",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "胶带；磁带；带子；纸带"
+        }
+      ]
+    },
+    {
+      "id": "target",
+      "order": 560,
+      "word": "target",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "目标；对象；指标；靶子"
+        }
+      ]
+    },
+    {
+      "id": "task",
+      "order": 561,
+      "word": "task",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "任务；工作；课题"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "order": 562,
+      "word": "team",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "队；队伍；团队；小组"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "order": 563,
+      "word": "technical",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "技术的；技术性的；专业的；工艺的"
+        }
+      ]
+    },
+    {
+      "id": "technique",
+      "order": 564,
+      "word": "technique",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "技术；技巧；方法；工艺"
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "order": 565,
+      "word": "technology",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "科技；技术；工艺；工程技术"
+        }
+      ]
+    },
+    {
+      "id": "temporary",
+      "order": 566,
+      "word": "temporary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "暂时的；临时的；短暂的"
+        }
+      ]
+    },
+    {
+      "id": "tense",
+      "order": 567,
+      "word": "tense",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "紧张的；紧绷的；拉紧的"
+        }
+      ]
+    },
+    {
+      "id": "tentative",
+      "order": 568,
+      "word": "tentative",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "试探性的；暂定的；初步的；犹豫的"
+        }
+      ]
+    },
+    {
+      "id": "terminate",
+      "order": 569,
+      "word": "terminate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "终止；结束；到期"
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "order": 570,
+      "word": "text",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "文本；正文；原文；课文"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "order": 571,
+      "word": "theme",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "主题；题目；话题"
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "order": 572,
+      "word": "theory",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "理论；学说；原理；观点"
+        }
+      ]
+    },
+    {
+      "id": "thereby",
+      "order": 573,
+      "word": "thereby",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "借此；由此；从而"
+        }
+      ]
+    },
+    {
+      "id": "thesis",
+      "order": 574,
+      "word": "thesis",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "论文；学位论文；论点；论题"
+        }
+      ]
+    },
+    {
+      "id": "topic",
+      "order": 575,
+      "word": "topic",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "话题；主题；题目；议题"
+        }
+      ]
+    },
+    {
+      "id": "trace",
+      "order": 576,
+      "word": "trace",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "痕迹；踪迹；迹象；微量"
+        }
+      ]
+    },
+    {
+      "id": "tradition",
+      "order": 577,
+      "word": "tradition",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "传统；风俗；惯例；传承"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "order": 578,
+      "word": "transfer",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "转移；调动；移交；转学"
+        }
+      ]
+    },
+    {
+      "id": "transform",
+      "order": 579,
+      "word": "transform",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "转变；改变；改造；使改观"
+        }
+      ]
+    },
+    {
+      "id": "transit",
+      "order": 580,
+      "word": "transit",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "运输；转运；过境；公共交通"
+        }
+      ]
+    },
+    {
+      "id": "transmit",
+      "order": 581,
+      "word": "transmit",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "传送；传输；传播；传递"
+        }
+      ]
+    },
+    {
+      "id": "transparent",
+      "order": 582,
+      "word": "transparent",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "透明的；清澈的；易懂的；公开的"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "order": 583,
+      "word": "transport",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "运输；运送；输送；搬运"
+        }
+      ]
+    },
+    {
+      "id": "trend",
+      "order": 584,
+      "word": "trend",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "趋势；倾向；潮流；走向"
+        }
+      ]
+    },
+    {
+      "id": "trigger",
+      "order": 585,
+      "word": "trigger",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "诱因；起因；扳机；触发器"
+        },
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "触发；引起；促使"
+        }
+      ]
+    },
+    {
+      "id": "ultimate",
+      "order": 586,
+      "word": "ultimate",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "最终的；最后的；极限的；根本的"
+        }
+      ]
+    },
+    {
+      "id": "undergo",
+      "order": 587,
+      "word": "undergo",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "经历；经受；遭受；接受（检查等）"
+        }
+      ]
+    },
+    {
+      "id": "underlie",
+      "order": 588,
+      "word": "underlie",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "位于…下方；构成…的基础；是…的根源"
+        }
+      ]
+    },
+    {
+      "id": "undertake",
+      "order": 589,
+      "word": "undertake",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "承担；从事；着手；承诺"
+        }
+      ]
+    },
+    {
+      "id": "uniform",
+      "order": 590,
+      "word": "uniform",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "一致的；统一的；均匀的；不变的"
+        }
+      ]
+    },
+    {
+      "id": "unify",
+      "order": 591,
+      "word": "unify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "统一；使成一体；使一致"
+        }
+      ]
+    },
+    {
+      "id": "unique",
+      "order": 592,
+      "word": "unique",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "独特的；独一无二的；唯一的"
+        }
+      ]
+    },
+    {
+      "id": "utilize",
+      "order": 593,
+      "word": "utilize",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "利用；使用；运用"
+        }
+      ]
+    },
+    {
+      "id": "valid",
+      "order": 594,
+      "word": "valid",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "有效的；合法的；有根据的；合理的"
+        }
+      ]
+    },
+    {
+      "id": "variable",
+      "order": 595,
+      "word": "variable",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "变量；可变因素；可变数"
+        }
+      ]
+    },
+    {
+      "id": "vary",
+      "order": 596,
+      "word": "vary",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "变化；变动；不同；有差异"
+        }
+      ]
+    },
+    {
+      "id": "vehicle",
+      "order": 597,
+      "word": "vehicle",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "车辆；交通工具；运载工具；媒介"
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "order": 598,
+      "word": "verify",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "核实；证实；验证；查证"
+        }
+      ]
+    },
+    {
+      "id": "version",
+      "order": 599,
+      "word": "version",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "版本；说法；描述；译本"
+        }
+      ]
+    },
+    {
+      "id": "via",
+      "order": 600,
+      "word": "via",
+      "senses": [
+        {
+          "pos": [
+            "prep."
+          ],
+          "zh": "经由；途经；通过；借助"
+        }
+      ]
+    },
+    {
+      "id": "violate",
+      "order": 601,
+      "word": "violate",
+      "senses": [
+        {
+          "pos": [
+            "v."
+          ],
+          "zh": "违反；违背；侵犯；违犯"
+        }
+      ]
+    },
+    {
+      "id": "virtual",
+      "order": 602,
+      "word": "virtual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "实际上的；事实上的；虚拟的；模拟的"
+        }
+      ]
+    },
+    {
+      "id": "visible",
+      "order": 603,
+      "word": "visible",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "可见的；看得见的；明显的"
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "order": 604,
+      "word": "vision",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "愿景；远见；视力；视觉"
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "order": 605,
+      "word": "visual",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "视觉的；视力的；直观的"
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "order": 606,
+      "word": "volume",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "音量；体积；卷；册"
+        }
+      ]
+    },
+    {
+      "id": "voluntary",
+      "order": 607,
+      "word": "voluntary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "自愿的；志愿的；主动的；无偿的"
+        }
+      ]
+    },
+    {
+      "id": "wary",
+      "order": 608,
+      "word": "wary",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "谨慎的；警惕的；提防的；小心的"
+        }
+      ]
+    },
+    {
+      "id": "welfare",
+      "order": 609,
+      "word": "welfare",
+      "senses": [
+        {
+          "pos": [
+            "n."
+          ],
+          "zh": "福利；幸福；福祉；安康"
+        }
+      ]
+    },
+    {
+      "id": "whereas",
+      "order": 610,
+      "word": "whereas",
+      "senses": [
+        {
+          "pos": [
+            "conj."
+          ],
+          "zh": "然而；而；反之；鉴于"
+        }
+      ]
+    },
+    {
+      "id": "whereby",
+      "order": 611,
+      "word": "whereby",
+      "senses": [
+        {
+          "pos": [
+            "adv."
+          ],
+          "zh": "凭此；借以；由此；据此"
+        }
+      ]
+    },
+    {
+      "id": "widespread",
+      "order": 612,
+      "word": "widespread",
+      "senses": [
+        {
+          "pos": [
+            "adj."
+          ],
+          "zh": "广泛的；普遍的；大范围的；分布广的"
+        }
+      ]
+    }
+  ]
+}
