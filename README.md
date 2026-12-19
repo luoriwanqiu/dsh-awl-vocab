@@ -15,7 +15,7 @@
 
 3. 按界面提示完成安装并启用 **AWL 背单词**。
 
-也可以下载仓库 Release 中的 `AWL背单词_插件_v1.0.0.zip`，解压后在“添加插件”输入框中填写内层 `awl-vocab-plugin` 文件夹的绝对路径。
+也可以下载仓库 Release 中的 `dsh-awl-vocab-1.0.0.zip`，解压后在“添加插件”输入框中填写内层 `awl-vocab-plugin` 文件夹的绝对路径。
 
 ### 通过 GitHub Pages 插件索引安装
 
