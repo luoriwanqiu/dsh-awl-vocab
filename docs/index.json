@@ -28,11 +28,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797678615,
+          "publishTimestamp": 1797678917,
           "source": {
             "type": "git",
             "url": "https://github.com/luoriwanqiu/dsh-awl-vocab",
-            "commit": "22dc962d596041225dd9b2b9f753d5e0413351d6"
+            "commit": "af429a9e877b4309b494f50b84d9c45c44752017"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
