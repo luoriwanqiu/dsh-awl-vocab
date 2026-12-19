@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "AWL 背单词",
+    "en": "AWL Vocabulary"
+  },
+  "description": {
+    "zh": "AWL570 学术词汇：中文释义、间隔复习、本机进度。",
+    "en": "AWL570 academic vocabulary with Chinese explanations, spaced review, and local progress."
+  },
+  "plugins": [
+    {
+      "name": "dsh-awl-vocab",
+      "title": {
+        "zh": "AWL 背单词",
+        "en": "AWL Vocabulary"
+      },
+      "description": {
+        "zh": "在 DeepSeek Harness 中用中文释义背 AWL 单词。612 个学术词，支持翻卡回忆、间隔复习、搜索筛选，学习进度仅保存在本机。",
+        "en": "Study 612 AWL academic words in DeepSeek Harness with Chinese explanations, flashcards, spaced review, search, and local-only progress."
+      },
+      "icon": "icons/awl-vocab.svg",
+      "author": "luoriwanqiu",
+      "homepage": "https://github.com/luoriwanqiu/dsh-awl-vocab#readme",
+      "repository": {
+        "url": "https://github.com/luoriwanqiu/dsh-awl-vocab"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797678615,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/luoriwanqiu/dsh-awl-vocab",
+            "commit": "22dc962d596041225dd9b2b9f753d5e0413351d6"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
